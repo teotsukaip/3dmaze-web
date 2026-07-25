@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3D迷路 — 暗闇の迷宮を歩き切れ</title>
+  <meta name="description" content="3D迷路は、トーチの灯りだけを頼りに進む iPhone 向け3Dダンジョン迷路ゲームです。制限時間・マップチラ見・ダッシュで、奥へ奥へと挑みます。">
+  <meta property="og:title" content="3D迷路">
+  <meta property="og:description" content="トーチの灯りだけを頼りに進む、iPhone 向け3Dダンジョン迷路。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/hero.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500&family=Zen+Old+Mincho:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-nav">
+    <a class="nav-brand" href="index.html">3D迷路</a>
+    <nav class="nav-links" aria-label="サイト内リンク">
+      <a href="#about">紹介</a>
+      <a href="privacy.html">プライバシー</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="ヒーロー">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero.png" alt="" width="1600" height="900">
+      </div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1 class="hero-brand">3D迷路</h1>
+        <p class="hero-lead">トーチの灯りだけが頼り。見えない角の向こうへ、歩き切れ。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#about">サービスを見る</a>
+          <a class="btn btn-ghost" href="privacy.html">プライバシーポリシー</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="section-label">About</p>
+      <h2>暗闇の迷路を、手のひらで。</h2>
+      <p>
+        「3D迷路」は、iPhone 向けの横向き専用3Dダンジョン迷路ゲームです。
+        ランダム生成される石造りの回廊を、仮想スティックとダッシュで進み、ゴールの光を目指します。
+      </p>
+      <p>
+        全体マップは数秒だけ覗ける制限つき。迷い、戻り、灯りを頼りにルートを読む——短時間でも緊張感のある探索体験を届けます。
+      </p>
+    </section>
+
+    <section class="section" id="features">
+      <p class="section-label">Features</p>
+      <h2>遊びの要点</h2>
+      <ul class="feature-list">
+        <li>
+          <h3>3Dダンジョン</h3>
+          <p>トーチと月光に照らされた石壁の迷路。三人称視点で、曲がり角の先だけが見えます。</p>
+        </li>
+        <li>
+          <h3>制限時間とマップ</h3>
+          <p>ステージごとに制限時間。マップは短時間のチラ見のみ——記憶と勘が頼りです。</p>
+        </li>
+        <li>
+          <h3>段階的な難易度</h3>
+          <p>迷路はステージが進むほど広く、枝分かれが増え、行き止まりも増えていきます。</p>
+        </li>
+      </ul>
+      <figure class="showcase">
+        <img src="assets/game.png" alt="3D迷路のゲーム画面イメージ" width="1600" height="900">
+      </figure>
+    </section>
+
+    <section class="section" id="privacy-note">
+      <p class="section-label">Privacy</p>
+      <h2>端末の中だけで完結</h2>
+      <p>
+        進捗や設定はお使いの iPhone 内にのみ保存します。アカウント登録はなく、広告識別子の取得や解析 SDK による行動追跡も行いません。
+        詳しくは <a href="privacy.html">プライバシーポリシー</a> をご覧ください。
+      </p>
+    </section>
+
+    <section class="section" id="support">
+      <p class="section-label">Support</p>
+      <h2>お問い合わせ</h2>
+      <p>
+        本サービスに関するご質問・ご意見は、
+        <a href="mailto:support@corevista.jp">support@corevista.jp</a>
+        までご連絡ください。
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© CoreVista — 3D迷路</span>
+    <nav aria-label="フッターリンク">
+      <a href="index.html">サービス紹介</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+  </footer>
+</body>
+</html>
